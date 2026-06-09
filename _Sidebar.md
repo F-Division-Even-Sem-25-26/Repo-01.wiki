@@ -1,4 +1,3 @@
-# Engineering Exploration
 - [[Home]]
 - [[Team Information]]
 - [[Problem definition]]
