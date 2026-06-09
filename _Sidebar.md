@@ -1,9 +1,9 @@
-## Fruit Peeling Machine
+## Engineering Exploration
 
 - [[Home]]
+- [[Team Information]]
 
 ### Project Planning
-- [[Team Information]]
 - [[Problem definition]]
 - [[Pertinent Information]]
 
