@@ -300,8 +300,6 @@ The study of existing solutions shows that a motorized fruit rotation mechanism 
 
 <h2>References</h2>
 
-<h2>References</h2>
-
 <ol>
   <li>
     S. K. Sharma, <i>Design and Development of Automatic Fruit Peeling Machine</i>,
