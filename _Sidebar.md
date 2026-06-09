@@ -1,6 +1,6 @@
 # Engineering Exploration
 ## [[Home]]
 ## [[0.ED WORKSHEET]]
-## [[Team Information]]
+## [[1.Team Information]]
 ## [[Problem definition]]
 ## [[Pertinent Information]]
