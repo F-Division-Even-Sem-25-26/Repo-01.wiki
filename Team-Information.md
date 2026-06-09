@@ -1,45 +1,45 @@
 <h1 align="center">🌟 TEAM INFORMATION 🌟</h1>
 
 <table align="center">
-  <tr style="background-color:#4F46E5; color:white;">
-    <th>Sl. No.</th>
-    <th>Name of the Student</th>
-    <th>Roll Number</th>
-    <th>USN</th>
+  <tr>
+    <th style="background-color:#2563EB; color:white;">Sl. No.</th>
+    <th style="background-color:#2563EB; color:white;">Name of the Student</th>
+    <th style="background-color:#2563EB; color:white;">Roll Number</th>
+    <th style="background-color:#2563EB; color:white;">USN</th>
   </tr>
 
-  <tr style="background-color:#E0F2FE;">
-    <td>1</td>
-    <td>Nithyathri NA</td>
-    <td>602</td>
-    <td><b>01FE25BCS324</b></td>
+  <tr>
+    <td style="background-color:#DBEAFE;">1</td>
+    <td style="background-color:#DBEAFE;">Nithyathri NA</td>
+    <td style="background-color:#DBEAFE;">602</td>
+    <td style="background-color:#DBEAFE;"><b>01FE25BCS324</b></td>
   </tr>
 
-  <tr style="background-color:#DCFCE7;">
-    <td>2</td>
-    <td>Prathamesh Patil</td>
-    <td>620</td>
-    <td><b>01FE25BCS343</b></td>
+  <tr>
+    <td style="background-color:#D1FAE5;">2</td>
+    <td style="background-color:#D1FAE5;">Prathamesh Patil</td>
+    <td style="background-color:#D1FAE5;">620</td>
+    <td style="background-color:#D1FAE5;"><b>01FE25BCS343</b></td>
   </tr>
 
-  <tr style="background-color:#FEF3C7;">
-    <td>3</td>
-    <td>Sumita Pagi</td>
-    <td>628</td>
-    <td><b>01FE25BCS383</b></td>
+  <tr>
+    <td style="background-color:#FEF3C7;">3</td>
+    <td style="background-color:#FEF3C7;">Sumita Pagi</td>
+    <td style="background-color:#FEF3C7;">628</td>
+    <td style="background-color:#FEF3C7;"><b>01FE25BCS383</b></td>
   </tr>
 
-  <tr style="background-color:#FCE7F3;">
-    <td>4</td>
-    <td>Kolli Sai Siddu</td>
-    <td>664</td>
-    <td><b>01FE25BCS418</b></td>
+  <tr>
+    <td style="background-color:#FCE7F3;">4</td>
+    <td style="background-color:#FCE7F3;">Kolli Sai Siddu</td>
+    <td style="background-color:#FCE7F3;">664</td>
+    <td style="background-color:#FCE7F3;"><b>01FE25BCS418</b></td>
   </tr>
 
-  <tr style="background-color:#FEE2E2;">
-    <td>5</td>
-    <td>J Anupama</td>
-    <td>669</td>
-    <td><b>01FE25BCS423</b></td>
+  <tr>
+    <td style="background-color:#FEE2E2;">5</td>
+    <td style="background-color:#FEE2E2;">J Anupama</td>
+    <td style="background-color:#FEE2E2;">669</td>
+    <td style="background-color:#FEE2E2;"><b>01FE25BCS423</b></td>
   </tr>
 </table>
