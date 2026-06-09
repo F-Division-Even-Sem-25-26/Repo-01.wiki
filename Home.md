@@ -50,6 +50,6 @@ Throughout the project, extensive research was conducted on existing fruit peeli
 <hr>
 
 <p align="center">
-<b>Department of Computer Science and Engineering</b><br>
+<b>CEER Department</b><br>
 KLE Technological University, Hubballi
 </p>
